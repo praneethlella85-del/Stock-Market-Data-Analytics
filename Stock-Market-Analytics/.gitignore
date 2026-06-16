@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Credentials and sensitive data
+gcp-key.json
+*.credentials
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Data files (large)
+*.csv
+!data/sample_stock_data.csv
+
+# Architecture files
+architecture.drawio.bak
+
+# OS
+Thumbs.db
+.DS_Store
